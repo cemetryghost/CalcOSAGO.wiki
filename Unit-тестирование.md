@@ -1,3 +1,8 @@
+```
+package com.example.osago;
+
+import static org.junit.jupiter.api.Assertions.*;
+
 class UserViewTest {
 
     @org.junit.jupiter.api.Test
@@ -12,3 +17,4 @@ class UserViewTest {
         assertEquals(1.1, user.getPowerKef(100));
     }
 }
+```
